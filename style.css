@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    line-height: 1.6;
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+header {
+    background-color: #181a1f;
+    color: #ffffff;
+    padding: 18px 0;
+}
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+.logo span {
+    color: #ff5722;
+}
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.2s;
+} 
+nav a:hover,
+nav a.active {
+    color: #ff5722;
+}
+.hero {
+    background-color: #23272f;
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 20px;
+}
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    color: #d1d5db;
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+}
+.btn {
+    display: inline-block;
+    background-color: #ff5722;
+    color: #ffffff;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+.btn:hover {
+    background-color: #e64a19;
+}
+.sections-preview {
+    padding: 50px 20px;
+}
+.sections-preview h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 35px;
+    color: #181a1f;
+}
+.cards-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: #ffffff;
+    flex: 1;
+    min-width: 280px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.tag {
+    display: inline-block;
+    background-color: #fff0eb;
+    color: #ff5722;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #181a1f;
+}
+.card p {
+    color: #555555;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.card-link {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+}
+.card-link:hover {
+    text-decoration: underline;
+}
+footer {
+    background-color: #181a1f;
+    color: #888888;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Шапка внутрішніх сторінок */
+.page-header {
+    background-color: #23272f;
+    color: #ffffff;
+    padding: 45px 20px;
+    text-align: center;
+}
+.page-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.page-header p {
+    color: #d1d5db;
+    max-width: 650px;
+    margin: 0 auto;
+}
+/* Стрічка постів у блозі */
+.blog-feed {
+    padding: 40px 20px;
+    max-width: 800px; /* трохи вужче для зручного читання статей */
+}
+.post-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 30px;
+}
+.post-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.post-num {
+    color: #888888;
+    font-size: 14px;
+    font-weight: 500;
+}
+.post-card h2 {
+    font-size: 24px;
+    color: #181a1f;
+    margin-bottom: 15px;
+}
+.post-card p {
+    color: #444444;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+/* Блок для картинок у постах */
+.post-image {
+    margin-top: 20px;
+    background-color: #f9fafb;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #eeeeee;
+}
+.post-image img {
+    width: 100%;
+    height: auto;
+	max-height: 450px;
+    object-fit: contain;
+    border-radius: 6px;
+    display: block;
+	background-color: #fcfcfc; 
+}
+.post-image figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #666666;
+    text-align: center;
+}
+/* Таблиця порівняння програм */
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 10px;
+}
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+.comparison-table th,
+.comparison-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+.comparison-table th {
+    background-color: #181a1f;
+    color: #ffffff;
+    font-weight: 600;
+}
+.comparison-table tr:hover {
+    background-color: #fff6f3;
+}
